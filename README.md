@@ -71,8 +71,6 @@ src/
 ├── ofApp.cpp/h          - Main application, terrain, jello grid
 ├── PhysicsPoint.cpp/h   - Individual physics particle
 └── main.cpp             - Entry point
-
-bin/em/app/              - WebAssembly build (coming soon)
 ```
 
 ## Implementation Details
