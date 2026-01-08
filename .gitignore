@@ -44,3 +44,7 @@ bin/em/app/*.wasm.map
 # Keep data directory placeholder
 !bin/data/
 !bin/data/.gitkeep
+
+# oF Project
+*.xcodeproj/
+.cache/
